@@ -59,13 +59,12 @@ These layers are intentionally kept separate and only combined carefully in repo
 
 ## Release State
 
-**Last verified: 2026-10-20.** This section is the current-release snapshot; [docs/LAUNCH.md](docs/LAUNCH.md) owns the dated evidence trail (newest entries first).
+**Last verified: 2026-10-20; store rows updated from the 2026-10-16 and 2026-10-18 observations.** This section is the current-release snapshot; [docs/LAUNCH.md](docs/LAUNCH.md) owns the dated evidence trail (newest entries first).
 
 | Platform | State |
 | --- | --- |
-| iOS | 1.0.2 (build 3) submitted to App Review on 2026-10-13. [VERIFY: submission outcome not yet recorded in docs/LAUNCH.md] |
-| iOS | Undo fix landed in source for 1.0.3 (not in any store build). 1.0.3 (build 4) candidate noted 2026-10-14. [VERIFY: candidate state not yet recorded in docs/LAUNCH.md] |
-| Android | Release preparation per [docs/ANDROID-RELEASE.md](docs/ANDROID-RELEASE.md); native build config and backup exclusions verified in source |
+| iOS | 1.0.3 publicly available on the US App Store (observed 2026-10-16; App Store Connect showed READY_FOR_SALE). Whether the store binary includes the Undo fix, and native acceptance, are not yet verified. Evidence: [docs/LAUNCH.md](docs/LAUNCH.md#october-16-public-us-103-availability-verified). |
+| Android | US Google Play listing live, free (observed 2026-10-18). Installed version/build and source mapping not recorded. Evidence: [docs/LAUNCH.md](docs/LAUNCH.md#october-18-public-us-google-play-availability-verified); release process in [docs/ANDROID-RELEASE.md](docs/ANDROID-RELEASE.md). |
 | Web (PWA) | Static Vite build on Vercel; origin must stay stable (IndexedDB is per-origin) |
 
 App version in `package.json`: `1.0.3`. The pre-Oct 2 architecture (server feedback, Supabase client) is gone; see docs/ARCHITECTURE.md.
