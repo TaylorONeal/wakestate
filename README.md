@@ -232,3 +232,13 @@ If this saved you time, a star helps other people find it. Issues and PRs are we
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+# README Disclaimer Snippet for wakestate
+
+Copy-ready disclaimer text:
+
+> wakestate converts and summarizes sleep-state data files. Examples in this repository are synthetic and invented for testing. This project is not a medical device and does not provide diagnosis or treatment advice. Review converted output before relying on it, keep backups of original files, and do not share real exports in public issues.
+
+## Placement
+
+Place this text near installation or usage instructions, before any example output. Keep the synthetic-data sentence when examples are shown.
