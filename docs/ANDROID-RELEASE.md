@@ -21,7 +21,7 @@ keyPassword=...
 
 ## 2. Version
 
-Set in `android/app/build.gradle`: `versionCode 1`, `versionName "1.0.0"` for the first upload. Raise `versionCode` by 1 for every upload to Play, including internal testing.
+Set in `android/app/build.gradle`: `versionCode 1`, `versionName "1.0.0"` for the first upload. Raise `versionCode` by 1 for every upload to Play, including internal testing. Play already has code 2, so the next upload needs 3 or higher ([release record](RELEASES.md)).
 
 ## 3. Build
 
